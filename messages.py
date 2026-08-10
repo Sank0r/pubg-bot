@@ -2,7 +2,7 @@ from config import TABLE_LINK, OWNER_NICK, PRICES
 
 
 WELCOME = (
-    "🎮 *БУСТ РЕЙТИНГА PUBG*\n\n"
+    "🎮 *БУСТ РЕЙТИНГА PUBG* 🎮\n\n"
     "Слоты обновляются в реальном времени.\n"
     "🟢 Зелёный — свободно\n"
     "🔴 Красный — занято\n\n"
